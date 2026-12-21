@@ -1,5 +1,5 @@
 # RoCEv2 BTH Header Parser
-*(Usage of AI was only during learning and planning, ALL CODE WAS WRITEN BY HAND)*
+*(Usage of AI was only during learning and planning, ALL CODE WAS WRITTEN BY HAND)*
 
 A C++17 command-line utility that parses raw Ethernet frames from `.pcap` capture files, filters for RoCEv2 traffic, and extracts key routing, congestion, and Base Transport Header (BTH) telemetry fields.
 
